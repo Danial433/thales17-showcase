@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    /* This ensures the image covers the whole screen and doesn't repeat */
+    background-image: url('image/backgro.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Optional: keeps background still while scrolling */
+    /* ... keep your other background properties ... */
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0.3), transparent 20%), 
+                      url('./Outils/image/backgro.jpg');   
+    background-color: #123c73; /* Fallback color */
+    color: #000;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    color: #fff;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.nav-links .active {
+    font-weight: bold;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 4px;
+}
+
+/* Center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 90px);
+}
+
+/* Login box with Glass effect */
+.login-box {
+    background: rgba(255, 255, 255, 0.85); /* 85% opacity */
+    backdrop-filter: blur(10px);           /* Blurs the background image behind the box */
+    -webkit-backdrop-filter: blur(10px);   /* Support for Safari */
+    width: 420px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 8px;                    /* Optional: softens the corners */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); /* Adds depth */
+}
+
+.login-box h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* Inputs */
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    background: #eee;
+}
+
+/* Options */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.options a {
+    text-decoration: none;
+    color: #555;
+}
+
+/* Button */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.login-box button:hover {
+    opacity: 0.9;
+}
+
+/* Signup */
+.signup {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.signup a {
+    color: #000;
+    text-decoration: underline;
+}

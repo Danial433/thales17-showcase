@@ -1,0 +1,114 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    /* Replace 'images/' with your actual folder name */
+    background-image: url('image/backgro.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #123c73; /* Fallback */
+    color: #000;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    color: #fff;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), transparent);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+.nav-links .active {
+    font-weight: bold;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 4px;
+}
+
+/* Center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 90px);
+}
+
+/* White card */
+.card {
+    /* Made semi-transparent white */
+    background: rgba(255, 255, 255, 0.8); 
+    
+    /* The glass blur effect */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    
+    width: 420px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* Added rounded corners and a shadow to make it pop against the pattern */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.card h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    line-height: 1.3;
+}
+
+/* Button */
+.action-btn {
+    padding: 12px 30px;
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.action-btn:hover {
+    opacity: 0.9;
+}
+
+.card input {
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.card input:focus {
+    border-color: #1a56a6; /* Highlight color from your background */
+    box-shadow: 0 0 5px rgba(26, 86, 166, 0.2);
+}
