@@ -4,7 +4,7 @@ Projet SAE - Galerie sécurisée de photos avec gestion des utilisateurs, captur
 
 ---
 
-# 📌 Description
+#  Description
 
 SAE_Thales17 est une application web développée en PHP/MySQL permettant :
 
@@ -21,9 +21,9 @@ Le projet a été réalisé dans le cadre d’une SAE Réseaux & Télécommunica
 
 ---
 
-# 🚀 Fonctionnalités principales
+#  Fonctionnalités principales
 
-## 🔐 Authentification
+##  Authentification
 
 - Connexion sécurisée
 - Mot de passe hashé avec `password_hash`
@@ -37,7 +37,7 @@ Le projet a été réalisé dans le cadre d’une SAE Réseaux & Télécommunica
 
 ---
 
-## 🔑 Première connexion sécurisée
+##  Première connexion sécurisée
 
 Lorsqu’un administrateur crée un utilisateur, il ne définit pas son mot de passe.
 
@@ -63,7 +63,7 @@ Cette méthode évite qu’un administrateur connaisse le mot de passe d’un ut
 
 ---
 
-## 🔁 Réinitialisation du mot de passe
+##  Réinitialisation du mot de passe
 
 En cas d’oubli du mot de passe :
 
@@ -81,7 +81,7 @@ L’utilisateur crée un nouveau mot de passe
 
 ---
 
-## 👤 Gestion des utilisateurs
+##  Gestion des utilisateurs
 
 ### Rôles disponibles
 
@@ -108,8 +108,7 @@ Le compte `super_admin` est protégé contre certaines actions sensibles.
 
 ---
 
-## 📷 Capture photo
-
+##  Capture photo
 L’utilisateur connecté peut prendre une photo depuis la page `dashboard.php`.
 
 La capture utilise la webcam du navigateur pour les tests actuels, puis la photo est envoyée vers PHP et sauvegardée automatiquement dans :
@@ -122,7 +121,7 @@ Chaque prise de photo est aussi enregistrée dans le journal des événements.
 
 ---
 
-## 🖼️ Galerie
+##  Galerie
 
 Fonctionnalités :
 
@@ -138,7 +137,7 @@ Fonctionnalités :
 
 ---
 
-## 📜 Journalisation
+##  Journalisation
 
 Les actions importantes sont enregistrées :
 
@@ -162,7 +161,7 @@ Le journal peut être filtré par :
 
 ---
 
-# 🛠️ Technologies utilisées
+#  Technologies utilisées
 
 - PHP
 - MySQL / MariaDB
@@ -175,7 +174,7 @@ Le journal peut être filtré par :
 
 ---
 
-# 📂 Structure du projet
+#  Structure du projet
 
 ```text
 SAE_Thales17/
@@ -216,7 +215,7 @@ SAE_Thales17/
 ├── login.php
 └── README.md
 ```
-## ⚙️ Configuration administrateur
+##  Configuration administrateur
 
 Une page de configuration permet aux administrateurs de modifier certains paramètres sans changer le code source.
 
@@ -232,7 +231,7 @@ Paramètres disponibles :
 Ces valeurs sont stockées dans la table `config`.
 ---
 
-# ⚙️ Installation locale pour les tests
+#  Installation locale pour les tests
 
 > XAMPP est utilisé uniquement pour tester le site en local pendant le développement.  
 > Le projet est prévu pour être déployé ensuite sur un Raspberry Pi avec un serveur web Apache et une base MySQL/MariaDB.
@@ -309,7 +308,7 @@ La table `logs` permet d’enregistrer les événements importants du site.
 
 ---
 
-# 🔑 Compte super administrateur
+#  Compte super administrateur
 
 Un compte `super_admin` peut être créé automatiquement par `init_db.php`.
 
@@ -324,7 +323,7 @@ Il est recommandé de changer ce mot de passe après la première connexion.
 
 ---
 
-# 🌐 Pages principales
+#  Pages principales
 
 | Page | Rôle |
 |---|---|
@@ -340,7 +339,7 @@ Il est recommandé de changer ce mot de passe après la première connexion.
 
 ---
 
-# 🔒 Sécurité implémentée
+#  Sécurité implémentée
 
 - Mots de passe hashés
 - Requêtes préparées PDO
@@ -356,7 +355,7 @@ Il est recommandé de changer ce mot de passe après la première connexion.
 
 ---
 
-# 📷 Intégration Raspberry Pi
+#  Intégration Raspberry Pi
 
 Le projet est prévu pour fonctionner sur un Raspberry Pi.
 
@@ -373,7 +372,7 @@ Pendant le développement, XAMPP est utilisé uniquement pour simuler l’enviro
 
 ---
 
-# 👨‍💻 Auteurs
+#  Auteurs
 
 Projet réalisé par :
 
